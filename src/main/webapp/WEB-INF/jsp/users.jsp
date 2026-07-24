@@ -8,24 +8,21 @@
     <div style="display: flex; flex-direction: column; gap: 25px; width: 700px; margin: auto;">
         <h2>Liste des inscriptions</h2>
         <table border="1">
-            <tr>
-                <th>Firstname</th>
-                <th>Lastname</th>
-                <th>Age</th>
-            </tr>
-
-           <%
-                List<User> users = (List<User>) request.getAttribute("users");
-
-                for(User user: users) {
-            %>
                 <tr>
-                    <td><%= user.getFirstname() %></td>
-                 </tr>
-            <%
-                }
-            %>
-        </table>
+                    <th>Firstname</th>
+                    <th>Lastname</th>
+                    <th>Age</th>
+                </tr>
+
+                <c:forEach items="${users}" var="user">
+                    <tr>
+                        <td>${user.firstname}</td>
+                        <td>${user.lastname}</td>
+                        <td>${user.age}</td>
+                    </tr>
+                </c:forEach>
+
+            </table>
         </div>
     </body>
 </html>
