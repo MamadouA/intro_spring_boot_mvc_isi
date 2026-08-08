@@ -2,7 +2,7 @@ LISTE DES UTILISATEURS CREES AVEC CommandLineRunner
 ![alt text](users.png)
 
 //---------------WEB APP---------------------
-FORMULAIRE DE CONNEXIOn
+FORMULAIRE DE CONNEXION
 ![alt text](login_form.png)
 
 CONNEXION AVEC LE COMPTE DE SOULEYMANE
