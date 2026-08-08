@@ -1,10 +1,10 @@
-package com.esmt.intro_spring_mvc.dto;
+package com.esmt.intro_spring_mvc.subscription;
 
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "users")
-public class User {
+@Table(name = "subscriptions")
+public class Subscription {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
